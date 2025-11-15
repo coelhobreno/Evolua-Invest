@@ -1,0 +1,25 @@
+{
+  "name": "evolua-invest-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Backend da plataforma Evolua Invest",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": ["investimentos", "carteira", "educacional"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "postgres": "^3.4.5",
+    "bcrypt": "^5.1.1",
+    "jsonwebtoken": "^9.0.2",
+    "dotenv": "^16.4.7",
+    "cors": "^2.8.5",
+    "multer": "^2.0.2",
+    "pdf-parse": "^1.1.1",
+    "csv-parser": "^3.0.0"
+  }
+}
